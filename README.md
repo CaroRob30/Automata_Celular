@@ -1,13 +1,7 @@
 # Autómata celular
 
-Simulación de un ecosistema en Java. Plantas y animales ocupan celdas de un tablero y evolucionan durante varios ciclos según reglas de movimiento, alimentación, convivencia y reproducción.
+Simulación por ciclos de plantas y animales sobre un tablero. Las entidades ocupan celdas y siguen reglas de movimiento, alimentación y reproducción. El programa registra eventos y movimientos para exportarlos a CSV.
 
-## Qué muestra
+## Ejecución local
 
-- Modelado orientado a objetos de seres vivos y celdas.
-- Reglas de comportamiento organizadas por responsabilidad.
-- Registro de eventos y movimientos con exportación a CSV.
-
-## Ejecutar
-
-Abre el proyecto con **JDK 21** y ejecuta [`Main`](src/Main.java). Los parámetros del tablero, los ciclos y la población inicial están en [`Configuracion.java`](src/AutomataCelular/Configuracion.java). Para exportar los CSV en otra máquina, configura `RUTA_DE_ARCHIVO` con una carpeta local que tenga permisos de escritura.
+Abre el proyecto con JDK 21 y ejecuta [Main](src/Main.java). En [Configuracion.java](src/AutomataCelular/Configuracion.java) se ajustan el tablero, la población y el número de ciclos. Para que la exportación funcione en otra máquina, configura `RUTA_DE_ARCHIVO` con una carpeta local con permisos de escritura.
